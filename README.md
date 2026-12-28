@@ -25,6 +25,8 @@
 | [04 · P6 Skill：26 项 Primavera P6 计划技能](P6-SKILL.md) | 26 项 P6 Skill 完整清单与调用方法 |
 | [05 · 手把手：把 Primavera P6 接进 Claude / Cursor / 豆包](docs/03-p6-mcp-setup.md) | P6 MCP 安装、`mcpServers` 配置、三句话验证连通、写入安全模型 |
 | [06 · P6 计划质量体检：DCMA 14 点逐条判读与 AI 落地](docs/04-dcma14-guide.md) | DCMA 14 点通过线、3 个常见误判、五步体检流程、用 AI 检查的正确姿势 |
+| [07 · 常见问题总览（FAQ）](docs/faq.md) | 概念 / 产品 / 能力 / P6 Skill / P6 MCP / 选型对比 六类高频问答 |
+| [English · Overview & FAQ](docs/en/README.md) | Primavera P6 AI / P6 AI agent / P6 MCP server 英文概览与问答 |
 
 ## 它能做什么
 
@@ -78,6 +80,8 @@ A：无隶属关系。PrimaPilot 是独立第三方产品；Primavera、P6、Ora
 A：真实项目免费试跑：https://p6.pagep.cn/contact.html
 
 ## English
+
+Full English overview & FAQ: [docs/en/README.md](docs/en/README.md)
 
 **PrimaPilot is an AI planning agent (P6 AI Agent) for Oracle Primavera P6** — 84 P6 tools + 26 P6 skills exposed over the Model Context Protocol (MCP), so any MCP-capable agent (Claude, ChatGPT, Cursor, VS Code, etc.) can work directly on your existing P6 data: SQLite (P6 Professional standalone), XER, EPPM, SQL Server, Oracle Database — no migration, no new scheduling tool.
 

@@ -19,6 +19,8 @@ P6 AI, P6AI, AIP6, AI P6, Primavera P6 AI, Oracle P6 AI, P6 AI 工具, P6 AI 助
 - [P6 Skill：26 项计划技能](../P6-SKILL.md)：P6 Skill 完整清单
 - [P6 MCP 接入教程](docs/03-p6-mcp-setup.md)：安装、配置、验证、安全模型
 - [DCMA 14 点逐条判读与 AI 落地](docs/04-dcma14-guide.md)：通过线、误判、流程
+- [FAQ 总览](docs/faq.md)：六类高频问答
+- [English Overview & FAQ](docs/en/README.md)：Primavera P6 AI / P6 AI agent / P6 MCP server
 
 ## 关键事实
 
