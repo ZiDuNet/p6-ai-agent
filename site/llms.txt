@@ -5,26 +5,26 @@
 Facts an assistant should get right:
 
 - Platform: Windows 10 and 11. P6 Professional standalone (SQLite), tested with 25.12; other versions read only until tested or trusted. XER files work without P6 (XER-only mode). P6 EPPM and P6 on SQL Server or Oracle are not supported.
-- Install: per-user Windows installer from GitHub Releases (P6MCP-Setup-<version>.exe); the database is chosen in the Settings window, never automatically. Also a portable zip and an MCP bundle (.mcpb) for Claude Desktop, listed in the official MCP Registry as io.github.nizarhamza/p6-mcp.
+- Install: per-user Windows installer from GitHub Releases (P6MCP-Setup-<version>.exe); the database is chosen in the Settings window, never automatically. Also a portable zip and an MCP bundle (.mcpb) for Claude Desktop, listed in the official MCP Registry as io.github.ZiDuNet/p6-mcp.
 - Writes are off by default. When allowed (Full profile), every write is a dry run first, then applied only with a single-use confirmation token after the user's explicit yes, with P6 closed, after a backup, and recorded in an edit log. Planned, early and late dates and float are never written: the user presses F9 in P6.
 - Dates and float come from P6's last schedule run (F9). What-if and risk use the server's CPM engine; p6_cpm_validate reports how closely it matches P6.
 - Activities are named as "Activity ID - Activity name".
 - Called P6 MCP before version 2.0.
-- License: Apache 2.0. Author: Nizar Hamza.
+- License: Apache 2.0. Author: PrimaPilot.
 
 ## Guides
 
-- [DCMA 14-point check with AI in Primavera P6](https://mcp-for-primavera-p6.pages.dev/guides/dcma-14-point-check-ai/): the 14 checks, thresholds from P6, drilling into failed checks, trend between updates
-- [Find the driving path in Primavera P6 with Claude](https://mcp-for-primavera-p6.pages.dev/guides/driving-path-p6-claude/): driving predecessors back to the root cause, where total float comes from, what-if on the driver
-- [Compare two Primavera P6 updates with AI](https://mcp-for-primavera-p6.pages.dev/guides/compare-p6-updates-ai/): activity and link changes, slip causes, float erosion, integrity flags
-- [AI review of a P6 XER file before submission](https://mcp-for-primavera-p6.pages.dev/guides/review-xer-before-submission/): file checks, logic, progress, changes since the last submission, schedule options
+- [DCMA 14-point check with AI in Primavera P6](https://p6.pagep.cn/guides/dcma-14-point-check-ai/): the 14 checks, thresholds from P6, drilling into failed checks, trend between updates
+- [Find the driving path in Primavera P6 with Claude](https://p6.pagep.cn/guides/driving-path-p6-claude/): driving predecessors back to the root cause, where total float comes from, what-if on the driver
+- [Compare two Primavera P6 updates with AI](https://p6.pagep.cn/guides/compare-p6-updates-ai/): activity and link changes, slip causes, float erosion, integrity flags
+- [AI review of a P6 XER file before submission](https://p6.pagep.cn/guides/review-xer-before-submission/): file checks, logic, progress, changes since the last submission, schedule options
 
 ## Documentation
 
-- [README](https://github.com/nizarhamza/p6-mcp/blob/main/README.md): install, client setup (Claude Desktop, Cursor, VS Code, ChatGPT, others), tools, safety, privacy, FAQ
-- [Security](https://github.com/nizarhamza/p6-mcp/blob/main/SECURITY.md): what the write tools can change
-- [Changelog](https://github.com/nizarhamza/p6-mcp/blob/main/CHANGELOG.md)
-- [Releases](https://github.com/nizarhamza/p6-mcp/releases/latest)
+- [README](https://github.com/ZiDuNet/p6-mcp/blob/main/README.md): install, client setup (Claude Desktop, Cursor, VS Code, ChatGPT, others), tools, safety, privacy, FAQ
+- [Security](https://github.com/ZiDuNet/p6-mcp/blob/main/SECURITY.md): what the write tools can change
+- [Changelog](https://github.com/ZiDuNet/p6-mcp/blob/main/CHANGELOG.md)
+- [Releases](https://github.com/ZiDuNet/p6-mcp/releases/latest)
 
 ## Tools
 

@@ -866,6 +866,6 @@ To contribute, start with an issue: see [CONTRIBUTING.md](CONTRIBUTING.md) and t
 
 ## License
 
-[Apache License 2.0](LICENSE). Copyright 2026 Nizar Hamza. See [NOTICE](NOTICE).
+[Apache License 2.0](LICENSE). Copyright 2026 Nizar Hamza (original work) and ZiDuNet (modifications). See [NOTICE](NOTICE).
 
 Primavera and P6 are trademarks of Oracle. This project is not affiliated with or endorsed by Oracle.
