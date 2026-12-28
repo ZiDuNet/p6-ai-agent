@@ -18,7 +18,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://p6.pagep.cn/"
-Repository = "https://github.com/ZiDuNet/p6-mcp"
+Repository = "https://github.com/ZiDuNet/p6-ai-agent"
 
 [project.optional-dependencies]
 settings = ["PySide6-Essentials>=6.7"]

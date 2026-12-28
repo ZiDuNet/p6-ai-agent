@@ -1,4 +1,4 @@
-<!-- mcp-name: io.github.ZiDuNet/p6-mcp -->
+<!-- mcp-name: io.github.ZiDuNet/p6-ai-agent -->
 ![PrimaPilot · P6 MCP](assets/brand/png/p6mcp-banner.png)
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
@@ -73,7 +73,7 @@ PrimaPilot runs on Windows 10 or 11, next to P6 Professional. Nothing else to in
 bundled.
 
 1. Download `P6MCP-Setup-<version>.exe` from
-   [Releases](https://github.com/ZiDuNet/p6-mcp/releases/latest) and check it against
+   [Releases](https://github.com/ZiDuNet/p6-ai-agent/releases/latest) and check it against
    `SHA256SUMS.txt` (`certutil -hashfile P6MCP-Setup-3.1.1.exe SHA256`).
 2. Run it. It installs for your Windows user only (no administrator rights) and, on its last page, offers to
    register the server with every MCP client it finds (Claude Desktop, Claude Code, Cursor, VS Code, LM Studio,
@@ -87,7 +87,7 @@ Release builds are not code signed yet: Windows SmartScreen may warn on first la
 Check the SHA-256 first. Other packages on the release page: a **portable zip** (no installation) and an
 **MCP bundle** (`.mcpb`, server only) that Claude Desktop installs in one click; it is also the package listed in
 the [official MCP Registry](https://registry.modelcontextprotocol.io) as
-`io.github.ZiDuNet/p6-mcp`.
+`io.github.ZiDuNet/p6-ai-agent`.
 
 **Updates.** The installed app (its tray icon) checks for a new release every few hours. With automatic updates
 on (the default, **Logs and updates**), it downloads the release, checks its SHA-256 and installs it silently as

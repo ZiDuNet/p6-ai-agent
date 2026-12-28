@@ -80,7 +80,7 @@ Planned, early and late dates and float are never written: P6 recalculates them 
   notes start a line with "Mandatory update" installs by itself; an update is installed only after its SHA256
   matches the release's `SHA256SUMS.txt`, the installer is not code signed yet) and the skill shop, which can be
   turned off (anonymous reads of the public catalog
-  ZiDuNet/p6-mcp-shop under raw.githubusercontent.com, when the Shop page or a `p6_shop_*` tool asks, at
+  ZiDuNet/p6-ai-agent-shop under raw.githubusercontent.com, when the Shop page or a `p6_shop_*` tool asks, at
   the first start of the Settings app and on Restore core skills for the core set, and with automatic updates
   on for newer versions of the shop skills not edited locally; each skill file is checked against the
   catalog index's SHA256; with the shop off, the core set comes from the copy shipped with MCP for Primavera P6). MCP for Primavera P6
@@ -111,6 +111,6 @@ Security fixes go to the latest release.
 ## Reporting a vulnerability
 
 Please report it privately through GitHub: **Security**, **Report a vulnerability** on
-https://github.com/ZiDuNet/p6-mcp. Do not open a public issue, and never attach a real schedule,
+https://github.com/ZiDuNet/p6-ai-agent. Do not open a public issue, and never attach a real schedule,
 database or XER file: describe the problem, or reproduce it with the synthetic test database
 (`tests/fixtures/make_db.py`).
