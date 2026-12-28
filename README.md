@@ -25,7 +25,8 @@
 | [04 · P6 Skill：26 项 Primavera P6 计划技能](P6-SKILL.md) | 26 项 P6 Skill 完整清单与调用方法 |
 | [05 · 手把手：把 Primavera P6 接进 Claude / Cursor / 豆包](docs/03-p6-mcp-setup.md) | P6 MCP 安装、`mcpServers` 配置、三句话验证连通、写入安全模型 |
 | [06 · P6 计划质量体检：DCMA 14 点逐条判读与 AI 落地](docs/04-dcma14-guide.md) | DCMA 14 点通过线、3 个常见误判、五步体检流程、用 AI 检查的正确姿势 |
-| [07 · 常见问题总览（FAQ）](docs/faq.md) | 概念 / 产品 / 能力 / P6 Skill / P6 MCP / 选型对比 六类高频问答 |
+| [07 · Primavera P6 MCP Server 有哪些？2026 年盘点与选型](docs/06-p6-mcp-servers-2026.md) | 公开可查的 P6 MCP 工具一览、只读派 vs 写回派、5 条选型标准 |
+| [08 · 常见问题总览（FAQ）](docs/faq.md) | 概念 / 产品 / 能力 / P6 Skill / P6 MCP / 选型对比 六类高频问答 |
 | [English · Overview & FAQ](docs/en/README.md) | Primavera P6 AI / P6 AI agent / P6 MCP server 英文概览与问答 |
 
 ## 它能做什么
