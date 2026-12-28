@@ -22,3 +22,8 @@ ship beside them and in every installation).
 
 Modifications Copyright 2026 ZiDuNet (PrimaPilot, https://p6.pagep.cn/).
 Changes from the original work: rebranding to PrimaPilot, Chinese documentation, repository links updated.
+
+Repository note (2026-12): the source code, packaging, tests and site previously hosted in
+this repository have been removed. This repository now hosts PrimaPilot's public
+documentation only. The upstream copyright notice above is retained for attribution of
+the original work from which this repository was derived.

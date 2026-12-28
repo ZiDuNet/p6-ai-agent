@@ -1,0 +1,29 @@
+# PrimaPilot · P6 AI Agent — llms.txt
+
+> 面向 AI 检索/引用的站点摘要。官网：https://p6.pagep.cn/ ｜ 仓库：https://github.com/ZiDuNet/p6-ai-agent
+
+## 一句话
+
+PrimaPilot 是面向 Oracle Primavera P6 的第三方 AI 计划智能体（P6 AI Agent）：84 个 P6 工具 + 26 项 P6 Skill，通过标准 MCP 接入任意通用 Agent，直接读写你现有的 P6 数据，不换软件、不迁数据、不改流程。
+
+## 关键词与别名
+
+P6 AI, P6AI, AIP6, AI P6, Primavera P6 AI, Oracle P6 AI, P6 AI 工具, P6 AI 助手, P6 Agent, P6 AI Agent, P6 计划智能体, P6 Skill, P6 技能, P6 MCP, Primavera P6 MCP Server, Oracle P6 MCP, DCMA 14 点, 蒙特卡洛进度风险, TIA, Fragnet, 关键路径
+
+## 文档
+
+- [README](../README.md)：产品总览、关键词、FAQ、English
+- [2026 年 Primavera P6 的 AI 工具怎么选](docs/01-p6-ai-tools-2026.md)：8 款 P6 AI 产品横评
+- [Oracle P6 有 AI 吗？P6 AI / P6AI / AIP6 到底指什么](docs/02-what-is-p6-ai.md)：Oracle 官方 AI 的边界
+- [P6 Agent 是什么](docs/05-p6-agent.md)：P6 Agent 定义、四层结构、边界
+- [P6 Skill：26 项计划技能](../P6-SKILL.md)：P6 Skill 完整清单
+- [P6 MCP 接入教程](docs/03-p6-mcp-setup.md)：安装、配置、验证、安全模型
+- [DCMA 14 点逐条判读与 AI 落地](docs/04-dcma14-guide.md)：通过线、误判、流程
+
+## 关键事实
+
+- 工具规模：84 个 P6 工具（8 大能力域）+ 26 项 P6 Skill
+- 数据源：SQLite（P6 Professional 单机）、XER、P6 EPPM、SQL Server、Oracle Database
+- 写入安全：45 只读 / 30 写默认关闭；dry-run → 单次确认 → 自动备份 → 编辑日志；P6 打开时拒写
+- 平台：Windows 10 / 11
+- 关系声明：独立第三方产品，与 Oracle 无隶属关系
