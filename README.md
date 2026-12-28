@@ -1,34 +1,36 @@
-<!-- mcp-name: io.github.nizarhamza/p6-mcp -->
-![MCP for Primavera P6](assets/brand/png/p6mcp-banner.png)
+<!-- mcp-name: io.github.ZiDuNet/p6-mcp -->
+![PrimaPilot · P6 MCP](assets/brand/png/p6mcp-banner.png)
 
-[![Latest release](https://img.shields.io/github/v/release/nizarhamza/p6-mcp?label=release)](https://github.com/nizarhamza/p6-mcp/releases/latest)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 ![Windows 10 and 11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0A1A33)
-[![M8ven Score](https://m8ven.ai/badge/mcp/nizarhamza-p6-mcp-151l9d?v=5514a55ce01fb84cdf4699c8d59f0d6b)](https://m8ven.ai/mcp/nizarhamza-p6-mcp-151l9d?s=readme)
-[![MCP for Primavera P6 MCP server](https://mcprush.com/badge/mcp-for-primavera-p6/card.svg)](https://mcprush.com/to/mcp-for-primavera-p6?ref=badge)
-[![P6 MCP MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/nizarhamza/p6-mcp/badges/card.svg)](https://glama.ai/mcp/servers/nizarhamza/p6-mcp)
 
-# MCP for Primavera P6: Primavera P6 MCP Server
+# PrimaPilot · P6 MCP — Primavera P6 AI 计划智能体（P6 AI / P6 Agent / P6 Skill）
 
-**MCP for Primavera P6** is a local [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that
-connects Claude, ChatGPT, Cursor, VS Code and any other MCP client to your **Oracle Primavera P6 Professional**
-schedules on Windows. It reads the P6 database itself (P6 Professional standalone, SQLite), a local read-only
-copy of projects of a **P6 Professional database on SQL Server or Oracle**, plain **XER files**, or projects of a
-live **P6 EPPM server** (on premises or Oracle Cloud), and answers scheduling questions with real
-computations: critical path and driving path, total float, the **DCMA 14-point check**, look-ahead, baseline and
-update comparison, CPM what-if and Monte Carlo schedule risk, with Excel, Word and interactive HTML reports. Unlike XER-only MCP servers, it can also **write
-changes back**: to the P6 database (durations, logic, constraints, actuals, resource assignments, calendars,
-baselines, steps, notebooks, expenses and UDFs), or to the P6 EPPM server through a push you approve. Each change is previewed in a dry run, applied only after your confirmation,
-backed up first and recorded in an edit log.
+**PrimaPilot 是面向 Oracle Primavera P6 的 AI 计划智能体（P6 Agent）：84 个 P6 工具 + 26 项 P6 Skill，通过标准 MCP 接入 Claude、ChatGPT、Cursor、VS Code、DeepSeek、豆包、千问等通用 Agent，直连你原有的 P6 数据库（SQLite / XER / EPPM / SQL Server / Oracle）——不换软件、不迁数据、不改流程，写入前先预览、自动备份、留编辑日志。**
 
-> MCP for Primavera P6 is an independent project. It is not affiliated with, endorsed or sponsored by Oracle.
-> Oracle, Primavera and P6 are trademarks of Oracle and/or its affiliates.
+| 你可能在搜 | 直接看 |
+|---|---|
+| P6 AI 是什么？Oracle P6 有没有 AI？ | https://p6.pagep.cn/p6-ai.html |
+| P6 Agent / P6 计划智能体是什么？ | https://p6.pagep.cn/ |
+| P6 Skill / P6 技能有哪些（26 项）？ | https://p6.pagep.cn/product.html |
+| P6 MCP / Primavera P6 MCP Server 怎么接？ | https://p6.pagep.cn/p6-mcp.html |
+| P6 的 DCMA 14 点体检怎么做？ | https://p6.pagep.cn/dcma14.html |
+| 预约免费试跑 | https://p6.pagep.cn/contact.html |
 
-![Demo, a replay of a real run on the synthetic demo project DEMO-SS225: an AI assistant traces the driving path of MS-1100 - Project completion, then runs a what-if on PRC-TR-1040](docs/images/demo.gif)
+- **数据源**：单机版 P6（SQLite）、XER 文件、P6 EPPM 服务器、SQL Server 与 Oracle Database
+- **核心能力**：AI 计划编制、DCMA 14 点质量审计、蒙特卡洛进度风险（P10–P90）、Fragnet / TIA 工期影响分析、更新完整性审查、Excel / Word / HTML 看板
+- **安全模型**：45 个只读工具开箱可用；30 个写工具默认关闭，写入先 dry-run 预览 → 单次确认 → 自动备份 → 编辑日志；P6 客户端打开时拒写；推演全在内存副本
+- **运行平台**：Windows 10 / 11（与 P6 Professional 一致）
+- **本仓库**：P6 MCP Server（PrimaPilot 的 MCP 接入形态）仓库 ｜ 官网：https://p6.pagep.cn/
 
-**Contents:** [What it does](#what-it-does) · [Install](#install) · [Connect your MCP client](#connect-your-mcp-client) ·
-[Tools](#tools) · [Compared with XER-only servers](#compared-with-xer-only-mcp-servers) · [Safety](#safety) ·
-[Privacy](#privacy) · [P6 skills](#p6-skills) · [FAQ](#faq) · [Troubleshooting](#troubleshooting)
+> **关键词 / Keywords**：P6 AI · P6AI · AIP6 · AI P6 · Primavera P6 AI · Oracle P6 AI · P6 AI 工具 · P6 AI 助手 · P6 Agent · P6 AI Agent · P6 计划智能体 · P6 智能体 · P6 Skill · P6 Skills · P6 技能 · P6 技能商店 · P6 MCP · Primavera P6 MCP Server · Oracle P6 MCP · P6 MCP Server · DCMA 14 点 · 蒙特卡洛进度风险 · P10 P50 P80 P90 · Fragnet · TIA · 工期影响分析 · 更新完整性审查 · 进度计划体检 · XER 分析
+
+> 独立第三方产品，与 Oracle 公司无隶属关系；Oracle、Primavera、P6 为 Oracle 及/或其关联公司的商标。
+> 本项目基于 Apache License 2.0 开源，原版权与署名见 [NOTICE](NOTICE) 与 [LICENSE](LICENSE)。
+
+---
+
+## English README（完整英文说明：84 tools、install、client setup、FAQ）
 
 ## What it does
 
@@ -67,16 +69,16 @@ from the schedule; the model explains it. Dates and float come from P6's last sc
 
 ## Install
 
-MCP for Primavera P6 runs on Windows 10 or 11, next to P6 Professional. Nothing else to install: Python is
+PrimaPilot runs on Windows 10 or 11, next to P6 Professional. Nothing else to install: Python is
 bundled.
 
 1. Download `P6MCP-Setup-<version>.exe` from
-   [Releases](https://github.com/nizarhamza/p6-mcp/releases/latest) and check it against
+   [Releases](https://github.com/ZiDuNet/p6-mcp/releases/latest) and check it against
    `SHA256SUMS.txt` (`certutil -hashfile P6MCP-Setup-3.1.1.exe SHA256`).
 2. Run it. It installs for your Windows user only (no administrator rights) and, on its last page, offers to
    register the server with every MCP client it finds (Claude Desktop, Claude Code, Cursor, VS Code, LM Studio,
    Cline, Devin (formerly Windsurf), Zed, Continue, Gemini CLI, Codex). Untick the ones you do not want.
-3. **MCP for Primavera P6 Settings** opens. Under **Database**, pick your P6 database (suggestions come from
+3. **PrimaPilot Settings** opens. Under **Database**, pick your P6 database (suggestions come from
    P6's own connection list), click **Test connection** (read only), then **Use this database**, and **Save**.
    The server never picks a database by itself: until you do this, every tool answers "No database configured".
 4. Restart your MCP client completely.
@@ -85,7 +87,7 @@ Release builds are not code signed yet: Windows SmartScreen may warn on first la
 Check the SHA-256 first. Other packages on the release page: a **portable zip** (no installation) and an
 **MCP bundle** (`.mcpb`, server only) that Claude Desktop installs in one click; it is also the package listed in
 the [official MCP Registry](https://registry.modelcontextprotocol.io) as
-`io.github.nizarhamza/p6-mcp`.
+`io.github.ZiDuNet/p6-mcp`.
 
 **Updates.** The installed app (its tray icon) checks for a new release every few hours. With automatic updates
 on (the default, **Logs and updates**), it downloads the release, checks its SHA-256 and installs it silently as
@@ -385,9 +387,9 @@ Settings shows a short notice of these changes on the first start of 4.0.
 ## Compared with XER-only MCP servers
 
 Several MCP servers read Primavera P6 **XER files**; some can also edit an XER and export a new one to import
-back into P6. MCP for Primavera P6 works on the **P6 Professional database itself**, and reads XER files too.
+back into P6. PrimaPilot works on the **P6 Professional database itself**, and reads XER files too.
 
-| | MCP for Primavera P6 | Typical XER-file MCP server |
+| | PrimaPilot | Typical XER-file MCP server |
 |---|---|---|
 | Reads XER files | Yes: inspect, import, export, XER-only mode | Yes |
 | Reads the P6 Professional database directly (every project, baselines, EPS, codes, UDFs, schedule options) | Yes | No: export an XER first |
@@ -499,7 +501,7 @@ the prompts.
 ### Skill shop
 
 The **Skill shop** page lists the P6 skills of the public catalog
-[nizarhamza/p6-mcp-shop](https://github.com/nizarhamza/p6-mcp-shop): the core set maintained with the app and the
+the PrimaPilot skill catalog (https://p6.pagep.cn/product.html): the core set maintained with the app and the
 skills other users shared. Reading it needs no account; the app reads it only when you open the page or ask your
 AI client (tools `p6_shop_search`, `p6_shop_get` and `p6_shop_install`, Full profile; an install shows the whole
 skill first and needs your confirmation). Read a skill before installing it: it is instructions for the AI, and a
@@ -525,7 +527,7 @@ hosted by the notification area app, for clients that need HTTP or to share one 
 
 ## Remote access (claude.ai and ChatGPT in the browser)
 
-**Since 3.2.** Remote access lets claude.ai and ChatGPT, in the browser or on a phone, use MCP for Primavera P6
+**Since 3.2.** Remote access lets claude.ai and ChatGPT, in the browser or on a phone, use PrimaPilot
 on your PC. Off by default; turn it on under **Remote access** in the Settings window.
 
 How it works: the AI app calls an HTTPS address in **your own Cloudflare account** (free plan, no domain needed:
@@ -639,7 +641,7 @@ activity panel with its dates, cost, resources and links; light and dark themes;
 project baseline), `weight=` (what the percentages weigh: `auto` = budgeted units, else cost; `units`, `cost`,
 `duration`, `equal` or `resource:<Resource ID>`), `codes=` (the code types shown). Its figures are the server's own:
 planned % and SPI match `p6_project_summary`. Without an AI client, the
-[p6-dashboard](https://github.com/nizarhamza/p6-dashboard) command line writes the same page, or serves the projects
+[p6-dashboard](https://p6.pagep.cn/product.html) command line writes the same page, or serves the projects
 of a database or XER files in the browser of this PC.
 
 ## Progress update from Excel or CSV
@@ -779,7 +781,7 @@ server is reached over the network.
 `p6_health_check` runs the 14 DCMA checks on the last F9, with the thresholds set in P6's schedule check settings
 for the project when they exist, else the DCMA defaults. The critical path test delays an activity in the
 server's CPM engine and runs only when that engine matches P6's dates. See the
-[DCMA 14-point check guide](https://mcp-for-primavera-p6.pages.dev/guides/dcma-14-point-check-ai/).
+[DCMA 14-point check guide](https://p6.pagep.cn/guides/dcma-14-point-check-ai/).
 
 **Are the dates computed by the AI?**
 No. Dates and float come from P6's last schedule run. What-if and risk use the server's CPM engine, and
@@ -815,7 +817,7 @@ Yes, under the Apache License 2.0.
 
 ## Troubleshooting
 
-- **"No database configured"**: open MCP for Primavera P6 Settings, select a database, Test connection, Use this
+- **"No database configured"**: open PrimaPilot Settings, select a database, Test connection, Use this
   database, Save.
 - **A tool is "not available in the Basic (or Review) profile"**: switch to Full under Tools and safety, Save,
   restart the client.
@@ -838,7 +840,7 @@ name, so updates and client registrations carry over.
 
 ## Uninstall
 
-Windows Settings > Apps > MCP for Primavera P6. The uninstaller removes the program, the `p6mcp` entries from your
+Windows Settings > Apps > PrimaPilot. The uninstaller removes the program, the `p6mcp` entries from your
 MCP clients and the startup entry. Your settings, backups and logs are kept.
 
 ## Development

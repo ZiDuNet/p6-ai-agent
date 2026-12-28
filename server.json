@@ -1,25 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.nizarhamza/p6-mcp",
-  "title": "MCP for Primavera P6",
-  "description": "Primavera P6 MCP server: critical path, DCMA checks, what-if and safe write-back to the P6 database",
+  "name": "io.github.ZiDuNet/p6-mcp",
+  "title": "PrimaPilot · P6 MCP (Primavera P6 AI Agent)",
+  "description": "PrimaPilot P6 MCP server for Oracle Primavera P6: 84 tools + 26 P6 skills — critical path, DCMA 14-point check, Monte Carlo risk, TIA, what-if, and safe write-back to the P6 database. Windows. Not affiliated with Oracle.",
   "version": "4.4.1",
-  "websiteUrl": "https://mcp-for-primavera-p6.pages.dev/",
+  "websiteUrl": "https://p6.pagep.cn/",
   "repository": {
-    "url": "https://github.com/nizarhamza/p6-mcp",
+    "url": "https://github.com/ZiDuNet/p6-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://mcp-for-primavera-p6.pages.dev/icon-256.png",
+      "src": "https://p6.pagep.cn/assets/img/brand-256.png",
       "mimeType": "image/png",
-      "sizes": ["256x256"]
+      "sizes": [
+        "256x256"
+      ]
     }
   ],
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/nizarhamza/p6-mcp/releases/download/v4.4.1/p6mcp-4.4.1.mcpb",
+      "identifier": "https://github.com/ZiDuNet/p6-mcp/releases/download/v4.4.1/p6mcp-4.4.1.mcpb",
       "version": "4.4.1",
       "transport": {
         "type": "stdio"

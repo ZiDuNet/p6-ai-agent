@@ -19,3 +19,6 @@ of this product and of its output on the synthetic demo project.
 The HTML dashboard (p6_export_html_dashboard, p6mcp/core/htmldash/web/fonts) embeds the IBM Plex Sans,
 IBM Plex Mono and Source Serif 4 fonts, Latin subsets, unchanged (SIL Open Font License 1.1; the licence texts
 ship beside them and in every installation).
+
+Modifications Copyright 2026 ZiDuNet (PrimaPilot, https://p6.pagep.cn/).
+Changes from the original work: rebranding to PrimaPilot, Chinese documentation, repository links updated.
